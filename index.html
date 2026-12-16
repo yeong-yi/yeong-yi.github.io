@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>신가영 | Security Researcher</title>
-<meta name="description" content="신가영 Security Researcher 포트폴리오 · 취약점 분석, IoT 보안, AI 보안, 디지털 포렌식">
+<meta name="description" content="신가영 Security Researcher 포트폴리오 | 취약점 분석, IoT 보안, AI 보안, 디지털 포렌식">
 <meta property="og:title" content="신가영 | Security Researcher">
 <meta property="og:description" content="취약점 분석, IoT 보안, AI 보안, 디지털 포렌식">
 <meta property="og:image" content="https://yeong-yi.github.io/assets/alpaca.jpg">
@@ -297,7 +297,7 @@
   footer { padding: 32px 0 48px; text-align: center; font-size: 13.5px; color: var(--text-3); }
 
 
-  /* 고정폭(코드) 글꼴 포인트: 숫자·날짜·라벨에만 */
+  /* 고정폭(코드) 글꼴 포인트: 숫자, 날짜, 라벨에만 */
   :root { --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Pretendard Variable", monospace; }
   .eyebrow, .sec-num, .p-top::before, .p-period, .r-date, .r-dur,
   .hero-card .row dt, td.cve a, th, .badge, .p-foot-label { font-family: var(--mono); letter-spacing: -0.02em; }
@@ -473,9 +473,9 @@
         <article class="project reveal">
           <div class="p-top">
             <div>
-              <div class="p-cat">Vulnerability Research · 팀 프로젝트</div>
+              <div class="p-cat">Vulnerability Research | 팀 프로젝트</div>
               <h3 class="p-title">소형 네트워크 장비 취약점 패턴 분석 및 신규 zero-day 발굴</h3>
-              <div class="p-meta">K-Shield Jr. 15기 취약점 분석과정 · 6인</div>
+              <div class="p-meta">K-Shield Jr. 15기 취약점 분석과정 | 6인</div>
             </div>
             <div class="p-period">2025.09 – 2025.12</div>
           </div>
@@ -504,9 +504,9 @@
         <article class="project reveal">
           <div class="p-top">
             <div>
-              <div class="p-cat">AI Infra Security · 팀 프로젝트</div>
+              <div class="p-cat">AI Infra Security | 팀 프로젝트</div>
               <h3 class="p-title">기업 LLM 서빙엔진 업데이트 보안 검증 자동화 솔루션 및 프레임워크 개발</h3>
-              <div class="p-meta">BoB 15기 보안컨설팅 트랙 · 4인</div>
+              <div class="p-meta">BoB 15기 보안컨설팅 트랙 | 4인</div>
             </div>
             <div class="p-period">2026.09 – 진행 중</div>
           </div>
@@ -516,12 +516,16 @@
             <dt>역할</dt>
             <dd><ul>
               <li>서빙엔진 동작 흐름 기반 위협 모델링</li>
-              <li>운영 중 위험 분석 및 런타임 탐지·차단 개발 (API 게이트웨이, Tetragon, Cilium)</li>
+              <li>운영 중 위험 분석 및 런타임 탐지/차단 개발 (API 게이트웨이, Tetragon, Cilium)</li>
+              <li>발표자료 제작</li>
             </ul></dd>
             <dt>성과</dt>
             <dd><ul>
               <li>프로젝트 진행 중</li>
-              <li>관련 논문: <strong>ACK 2026 논문경진대회 은상</strong> (한국정보처리학회) · 「vLLM 보안 수정에서 보안 함수 호출 누락에 대한 회귀 시험의 검출 한계 연구」</li>
+              <li><strong>CVE 1건</strong> 발급 (<a href="#cve">CVE-2026-114052</a>, vLLM)</li>
+              <li><strong>E-book 출간</strong> <a href="https://www.epubple.com/books/18793" target="_blank" rel="noopener">『LLM 서빙엔진, 어디까지 열고 어디서 막을까?』 ↗</a> (e퍼플, 2026.12, 공저)</li>
+              <li>학술대회 <strong>구두발표 2건</strong> (ACK 2026 한국정보처리학회, CISC-W'26 한국정보보호학회)</li>
+              <li>관련 논문: <strong>ACK 2026 논문경진대회 은상</strong> (한국정보처리학회), 「vLLM 보안 수정에서 보안 함수 호출 누락에 대한 회귀 시험의 검출 한계 연구」</li>
             </ul></dd>
             <dt>기술</dt>
             <dd class="tech">Security for AI, LLM Serving Security, Threat Modeling, Runtime Security</dd>
@@ -532,7 +536,7 @@
         <article class="project reveal">
           <div class="p-top">
             <div>
-              <div class="p-cat">Digital Forensics · 개인 프로젝트</div>
+              <div class="p-cat">Digital Forensics | 개인 프로젝트</div>
               <h3 class="p-title">디지털 포렌식 가상 침해사고 분석 보고서</h3>
               <div class="p-meta">개인 연구</div>
             </div>
@@ -540,10 +544,10 @@
           </div>
           <dl class="p-rows">
             <dt>내용</dt>
-            <dd>가상 침해 시나리오를 직접 설계·수행하고 디스크 이미지를 포렌식 분석</dd>
+            <dd>가상 침해 시나리오를 직접 설계/수행하고 디스크 이미지를 포렌식 분석</dd>
             <dt>역할</dt>
             <dd><ul>
-              <li>레지스트리·이벤트 로그로 타임라인 재구성</li>
+              <li>레지스트리/이벤트 로그로 타임라인 재구성</li>
               <li>BMP 이미지 안에 숨긴 ZIP 시그니처 식별 및 복구</li>
               <li>브라우저 아티팩트(SQLite) 연계 분석</li>
             </ul></dd>
@@ -562,7 +566,7 @@
         <article class="project reveal">
           <div class="p-top">
             <div>
-              <div class="p-cat">Digital Forensics · 학부연구생</div>
+              <div class="p-cat">Digital Forensics | 학부연구생</div>
               <h3 class="p-title">Apple OS AUL 기반 연속성(Continuity) 기능 연구</h3>
               <div class="p-meta">백석대학교 정보보호전공 디지털포렌식 연구실</div>
             </div>
@@ -593,11 +597,11 @@
     <div class="wrap">
       <div class="sec-head reveal"><span class="sec-num">03</span><svg class="sec-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg><h2 class="sec-title">Education</h2></div>
       <ul class="rlist tl tl-anim">
-          <li><div class="r-date">2026.07 – 현재</div><div class="r-main"><b>BoB(Best of the Best) 15기 보안컨설팅 트랙</b><span><em class="org">한국인터넷진흥원</em> · 차세대 보안리더 양성 프로그램</span><span class="detail">교육 중</span></div></li>
-          <li><div class="r-date">2025.07 – 2025.10</div><div class="r-main"><b>K-Shield Jr. 15기 취약점 분석과정 수료</b><span><em class="org">한국인터넷진흥원</em> · 300시간</span><span class="detail">웹 해킹, 시스템 해킹, 네트워크 해킹 실습과 취약점 진단 실무, 공유기 zero-day 발굴 팀 프로젝트 수행</span></div></li>
-          <li><div class="r-date">2025.03</div><div class="r-main"><b>[K-디지털] 시스템 보안 운영 수료</b><span><em class="org">한국기술교육대학교 온라인평생교육원</em> · 8시간</span><span class="detail">윈도우·리눅스 계정·권한 관리, 패스워드 크래킹·오버플로우·백도어 원리, 침입 예방 보안 설정</span></div></li>
-          <li><div class="r-date">2024.05</div><div class="r-main"><b>[K-디지털] 와이어샤크 네트워크 패킷 분석 수료</b><span><em class="org">한국기술교육대학교 온라인평생교육원</em> · 8시간</span><span class="detail">Wireshark로 패킷 캡처·필터링 및 프로토콜 분석</span></div></li>
-          <li><div class="r-date">2022.03 – 2026.02</div><div class="r-main"><b>백석대학교 컴퓨터공학부 정보보호전공 졸업</b><span>공학사 · 전공 학점 3.85 / 4.5</span></div></li>
+          <li><div class="r-date">2026.07 – 현재</div><div class="r-main"><b>BoB(Best of the Best) 15기 보안컨설팅 트랙</b><span><em class="org">한국인터넷진흥원</em> | 차세대 보안리더 양성 프로그램</span><span class="detail">교육 중</span></div></li>
+          <li><div class="r-date">2025.07 – 2025.10</div><div class="r-main"><b>K-Shield Jr. 15기 취약점 분석과정 수료</b><span><em class="org">한국인터넷진흥원</em> | 300시간</span><span class="detail">웹 해킹, 시스템 해킹, 네트워크 해킹 실습과 취약점 진단 실무, 공유기 zero-day 발굴 팀 프로젝트 수행</span></div></li>
+          <li><div class="r-date">2025.03</div><div class="r-main"><b>[K-디지털] 시스템 보안 운영 수료</b><span><em class="org">한국기술교육대학교 온라인평생교육원</em> | 8시간</span><span class="detail">윈도우/리눅스 계정/권한 관리, 패스워드 크래킹, 오버플로우, 백도어 원리, 침입 예방 보안 설정</span></div></li>
+          <li><div class="r-date">2024.05</div><div class="r-main"><b>[K-디지털] 와이어샤크 네트워크 패킷 분석 수료</b><span><em class="org">한국기술교육대학교 온라인평생교육원</em> | 8시간</span><span class="detail">Wireshark로 패킷 캡처/필터링 및 프로토콜 분석</span></div></li>
+          <li><div class="r-date">2022.03 – 2026.02</div><div class="r-main"><b>백석대학교 컴퓨터공학부 정보보호전공 졸업</b><span>공학사 | 전공 학점 3.85 / 4.5</span></div></li>
       </ul>
     </div>
   </section>
@@ -607,8 +611,8 @@
     <div class="wrap">
       <div class="sec-head reveal"><span class="sec-num">04</span><svg class="sec-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><h2 class="sec-title">Publications</h2></div>
       <ol class="refs reveal">
-          <li><span class="ref-no">[1]</span><div class="ref-main"><b>vLLM 보안 수정에서 보안 함수 호출 누락에 대한 회귀 시험의 검출 한계 연구</b><span class="ref-venue">ACK 2026 · 한국정보처리학회 추계학술발표대회 · 2026.11</span><span class="ref-sum">vLLM 보안 수정 17건을 되돌린 변이 78개로 기존 회귀 시험을 평가해, 호출 누락형 변이 18개 중 14개가 검출되지 않는 공백을 확인하고 사용 지점 시험으로 보완할 수 있음을 보임</span></div><div class="tg-wrap"><span class="tg hl">은상</span><span class="tg">2저자</span></div></li>
-          <li><span class="ref-no">[2]</span><div class="ref-main"><b>온라인 적응형 LLM 서빙에서 공유 추정기를 통한 사용자 간 성능 저하 공격 분석</b><span class="ref-venue">CISC-W'26 · 한국정보보호학회 동계학술대회 · 2026.10 · 논문번호 338</span><span class="ref-sum">악의적 피드백으로 공유 추정기를 포화시켜 다른 사용자의 처리량을 약 32% 떨어뜨리는 공격을 분석하고 대응 설계(GFC)를 제시함</span></div><div class="tg-wrap"><span class="tg">구두발표</span><span class="tg">3저자</span></div></li>
+          <li><span class="ref-no">[1]</span><div class="ref-main"><b>vLLM 보안 수정에서 보안 함수 호출 누락에 대한 회귀 시험의 검출 한계 연구</b><span class="ref-venue">ACK 2026 | 한국정보처리학회 추계학술발표대회 | 2026.11</span><span class="ref-sum">vLLM 보안 수정 17건을 되돌린 변이 78개로 기존 회귀 시험을 평가해, 호출 누락형 변이 18개 중 14개가 검출되지 않는 공백을 확인하고 사용 지점 시험으로 보완할 수 있음을 보임</span></div><div class="tg-wrap"><span class="tg hl">은상</span><span class="tg">구두발표</span><span class="tg">2저자</span></div></li>
+          <li><span class="ref-no">[2]</span><div class="ref-main"><b>온라인 적응형 LLM 서빙에서 공유 추정기를 통한 사용자 간 성능 저하 공격 분석</b><span class="ref-venue">CISC-W'26 | 한국정보보호학회 동계학술대회 | 2026.10 | 논문번호 338</span><span class="ref-sum">악의적 피드백으로 공유 추정기를 포화시켜 다른 사용자의 처리량을 약 32% 떨어뜨리는 공격을 분석하고 대응 설계(GFC)를 제시함</span></div><div class="tg-wrap"><span class="tg">구두발표</span><span class="tg">3저자</span></div></li>
       </ol>
     </div>
   </section>
@@ -618,10 +622,10 @@
     <div class="wrap">
       <div class="sec-head reveal"><span class="sec-num">05</span><svg class="sec-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg><h2 class="sec-title">Awards</h2></div>
       <ul class="rlist aw-list reveal">
-          <li><div class="r-date">2026.11</div><div class="r-main"><b>ACK 2026 논문경진대회 <em class="org">· 한국정보처리학회</em></b><span>vLLM 보안 수정의 회귀 시험 검출 한계 연구 논문</span></div><div class="tg-wrap"><span class="tg hl">은상</span></div></li>
-          <li><div class="r-date">2024.11</div><div class="r-main"><b>IIBC Start-up Invention Contest <em class="org">· 한국인터넷방송통신학회</em></b><span>IT 자격증 정보 앱 ‘컴모자’ 개발</span></div><div class="tg-wrap"><span class="tg">단체상</span></div></li>
-          <li><div class="r-date">2023.12</div><div class="r-main"><b>C언어 프로그래밍 경진대회 <em class="org">· 백석대학교 컴퓨터공학부</em></b><span>알고리즘 구현 및 메모리 효율성 평가 부문</span></div><div class="tg-wrap"><span class="tg">장려상</span></div></li>
-          <li><div class="r-date">2022.12</div><div class="r-main"><b>Smart IT 창작물 경진대회 <em class="org">· 백석대학교 컴퓨터공학부</em></b><span>학과 정보 소개 웹페이지 ‘백석사전’ 개발 참여</span></div><div class="tg-wrap"><span class="tg">장려상</span></div></li>
+          <li><div class="r-date">2026.11</div><div class="r-main"><b>ACK 2026 논문경진대회 <em class="org">| 한국정보처리학회</em></b><span>vLLM 보안 수정의 회귀 시험 검출 한계 연구 논문</span></div><div class="tg-wrap"><span class="tg hl">은상</span></div></li>
+          <li><div class="r-date">2024.11</div><div class="r-main"><b>IIBC Start-up Invention Contest <em class="org">| 한국인터넷방송통신학회</em></b><span>IT 자격증 정보 앱 ‘컴모자’ 개발</span></div><div class="tg-wrap"><span class="tg">단체상</span></div></li>
+          <li><div class="r-date">2023.12</div><div class="r-main"><b>C언어 프로그래밍 경진대회 <em class="org">| 백석대학교 컴퓨터공학부</em></b><span>알고리즘 구현 및 메모리 효율성 평가 부문</span></div><div class="tg-wrap"><span class="tg">장려상</span></div></li>
+          <li><div class="r-date">2022.12</div><div class="r-main"><b>Smart IT 창작물 경진대회 <em class="org">| 백석대학교 컴퓨터공학부</em></b><span>학과 정보 소개 웹페이지 ‘백석사전’ 개발 참여</span></div><div class="tg-wrap"><span class="tg">장려상</span></div></li>
       </ul>
     </div>
   </section>
@@ -631,8 +635,8 @@
     <div class="wrap">
       <div class="sec-head reveal"><span class="sec-num">06</span><svg class="sec-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><h2 class="sec-title">Activities</h2></div>
       <ul class="rlist reveal">
-          <li><div class="r-date">2025.11 – 2026.06<em class="r-dur">8개월</em></div><div class="r-main"><b>디지털포렌식 연구실 학부연구생</b><span>macOS·iOS 등 Apple 아티팩트 분석, 논문 준비</span></div></li>
-          <li><div class="r-date">2022.09 – 2024.08<em class="r-dur">2년</em></div><div class="r-main"><b>컴퓨터공학부 실습실 근로장학생</b><span>실습실 장비 운영·환경 구축, 네트워크 설정, OS 설치 지원</span></div></li>
+          <li><div class="r-date">2025.11 – 2026.06<em class="r-dur">8개월</em></div><div class="r-main"><b>디지털포렌식 연구실 학부연구생</b><span>macOS/iOS 등 Apple 아티팩트 분석, 논문 준비</span></div></li>
+          <li><div class="r-date">2022.09 – 2024.08<em class="r-dur">2년</em></div><div class="r-main"><b>컴퓨터공학부 실습실 근로장학생</b><span>실습실 장비 운영/환경 구축, 네트워크 설정, OS 설치 지원</span></div></li>
       </ul>
     </div>
   </section>
