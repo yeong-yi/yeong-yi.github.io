@@ -532,7 +532,33 @@
           </dl>
         </article>
 
-        <!-- 3. 포렌식 -->
+        <!-- 3. AUL -->
+        <article class="project reveal">
+          <div class="p-top">
+            <div>
+              <div class="p-cat">Digital Forensics | 학부연구생</div>
+              <h3 class="p-title">Apple OS AUL 기반 연속성(Continuity) 기능 연구</h3>
+              <div class="p-meta">백석대학교 정보보호전공 디지털포렌식 연구실</div>
+            </div>
+            <div class="p-period">2025.11 – 2026.06</div>
+          </div>
+          <dl class="p-rows">
+            <dt>내용</dt>
+            <dd>Mac, iPhone, iPad 간 AirDrop과 연속성 카메라를 직접 실행하고, 송수신 기기의 통합 로그(AUL)를 대조해 기기 간 전송 행위를 로그로 입증</dd>
+            <dt>주요 연구</dt>
+            <dd><ul>
+              <li><strong>전송 행위 확인</strong>: 송신 로그(<code>send-finish</code>)에서 전송 방식, 파일 크기, PIN 재시도 횟수 확인</li>
+              <li><strong>기기 식별</strong>: 로그의 IDS 값을 나의 찾기 캐시(<code>Devices.data</code>)와 대조해 기기 이름과 모델 특정</li>
+              <li><strong>파일 출처 연결</strong>: 수신 바이트 수와 실제 파일 크기를 대조해 파일을 보낸 기기 입증</li>
+            </ul></dd>
+            <dt>성과</dt>
+            <dd>기기 식별자 <strong>매핑 구조</strong> 분석, 학회 논문 투고 준비</dd>
+            <dt>기술</dt>
+            <dd class="tech">Digital Forensics, Apple Forensics, Log Analysis, macOS, iOS</dd>
+          </dl>
+        </article>
+
+        <!-- 4. 포렌식 -->
         <article class="project reveal">
           <div class="p-top">
             <div>
@@ -560,31 +586,6 @@
             <span class="p-foot-label">GitHub:</span>
             <a class="link" href="https://github.com/yeong-yi/Digital-Forensics-Artifact-Analysis-Report" target="_blank" rel="noopener">포렌식 분석 보고서 ↗</a>
           </div>
-        </article>
-
-        <!-- 4. AUL -->
-        <article class="project reveal">
-          <div class="p-top">
-            <div>
-              <div class="p-cat">Digital Forensics | 학부연구생</div>
-              <h3 class="p-title">Apple OS AUL 기반 연속성(Continuity) 기능 연구</h3>
-              <div class="p-meta">백석대학교 정보보호전공 디지털포렌식 연구실</div>
-            </div>
-            <div class="p-period">2025.11 – 2026.06</div>
-          </div>
-          <dl class="p-rows">
-            <dt>내용</dt>
-            <dd>AirDrop 등 Apple 연속성 기능 동작 시 남는 통합 로그(AUL) 분석</dd>
-            <dt>역할</dt>
-            <dd><ul>
-              <li>기기 간 교차 테스트 설계 및 로그 수집</li>
-              <li>핵심 프로세스 데이터 흐름, 기기 식별자 매핑 분석</li>
-            </ul></dd>
-            <dt>성과</dt>
-            <dd>학회 논문 투고 준비</dd>
-            <dt>기술</dt>
-            <dd class="tech">Digital Forensics, Apple Forensics, Log Analysis, macOS, iOS</dd>
-          </dl>
         </article>
 
       </div>
